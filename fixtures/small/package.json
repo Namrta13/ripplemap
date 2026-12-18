@@ -1,0 +1,8 @@
+{
+  "name": "fernhill-frontends",
+  "private": true,
+  "workspaces": [
+    "libs/*",
+    "apps/*"
+  ]
+}

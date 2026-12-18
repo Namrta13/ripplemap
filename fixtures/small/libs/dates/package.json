@@ -1,0 +1,7 @@
+{
+  "name": "@fernhill/dates",
+  "version": "1.4.1",
+  "dependencies": {
+    "@fernhill/tokens": "^2.0.0"
+  }
+}

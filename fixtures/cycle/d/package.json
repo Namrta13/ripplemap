@@ -1,0 +1,8 @@
+{
+  "name": "loop-app",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "loop-a": "^1.0.0"
+  }
+}

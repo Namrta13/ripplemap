@@ -1,0 +1,10 @@
+{
+  "name": "@fernhill/bakery-table",
+  "version": "1.0.0",
+  "dependencies": {
+    "@fernhill/dates": "1.x"
+  },
+  "peerDependencies": {
+    "@fernhill/ui-table": "^0.4.0"
+  }
+}

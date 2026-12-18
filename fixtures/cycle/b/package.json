@@ -1,0 +1,7 @@
+{
+  "name": "loop-b",
+  "version": "1.0.0",
+  "dependencies": {
+    "loop-c": "^1.0.0"
+  }
+}

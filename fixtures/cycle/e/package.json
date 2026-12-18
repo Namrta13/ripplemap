@@ -1,0 +1,7 @@
+{
+  "name": "self-ref",
+  "version": "1.0.0",
+  "dependencies": {
+    "self-ref": "^1.0.0"
+  }
+}

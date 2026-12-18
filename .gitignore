@@ -1,0 +1,22 @@
+# Dependencies and build output (the fixtures keep one node_modules on purpose)
+/node_modules/
+/dist/
+
+# Generated made-up workspace (same seed, same files: run `npm run generate`)
+/workspace/
+
+# Test and coverage output
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local settings and secrets
+.env
+.env.*
+
+# Editors and macOS
+.vscode/
+.idea/
+.DS_Store

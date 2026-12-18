@@ -1,0 +1,9 @@
+{
+  "name": "ferry-board",
+  "version": "1.2.0",
+  "private": true,
+  "dependencies": {
+    "@fernhill/dates": "workspace:*",
+    "@fernhill/ui-button": "^3.0.0"
+  }
+}

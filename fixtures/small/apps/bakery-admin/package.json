@@ -1,0 +1,13 @@
+{
+  "name": "bakery-admin",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@fernhill/bakery-table": "^1.0.0",
+    "@fernhill/ui-table": "^0.4.0",
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@fernhill/tokens": "^2.3.0"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "@fernhill/ui-button",
+  "version": "3.0.2",
+  "dependencies": {
+    "@fernhill/tokens": "^1.5.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  }
+}
